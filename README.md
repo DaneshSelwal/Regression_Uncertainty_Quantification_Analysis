@@ -82,8 +82,9 @@ documented in [v2.0 corrections](docs/CHANGELOG_FIXES.md). The earlier versions 
 `version-1.1` and `version-1.0`.
 
 The notebooks repeat their helper code so that each one runs alone on Kaggle. To use the methods in your own code, install
-the tested Python package [`reguq`](https://github.com/DaneshSelwal/reguq) (`pip install reguq`). It can also
-[run these eight notebooks](https://daneshselwal.github.io/reguq/guide/benchmark/) on any dataset.
+the tested Python package [`reguq`](https://github.com/DaneshSelwal/reguq) (`pip install reguq`). Version 1.1.1
+can also [run these eight notebooks](https://github.com/DaneshSelwal/reguq/blob/v1.1.1/docs/guide/benchmark.md) on any dataset
+(`pip install "reguq[benchmark]==1.1.1"`); later versions no longer include that code.
 
 ## Citation
 
