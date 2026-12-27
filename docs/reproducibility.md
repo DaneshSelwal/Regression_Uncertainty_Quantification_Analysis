@@ -52,8 +52,10 @@ The notebooks are a research pipeline whose methods cannot be imported into othe
 - prediction intervals and predictive distributions for any scikit-learn-compatible regressor;
 - coverage (overall, by bin and by interval size), width, interval score, CRPS, PIT and the quantile crossing rate as
   functions;
-- Monte-Carlo tests of each guarantee, and parity tests against the notebooks;
-- [`python -m reguq.benchmark`](https://daneshselwal.github.io/reguq/guide/benchmark/), which runs the eight notebooks on any
-  dataset and writes the same workbooks.
+- Monte-Carlo tests of each guarantee.
 
-Repeated random splits with confidence intervals are not included in version 1.1.1.
+Version 1.1.1 also has [`python -m reguq.benchmark`](https://github.com/DaneshSelwal/reguq/blob/v1.1.1/docs/guide/benchmark.md), which
+runs the eight notebooks on any dataset and writes the same workbooks, and parity tests against the notebooks
+(`pip install "reguq[benchmark]==1.1.1"`). Version 1.2.0 and later no longer include that code.
+
+Repeated random splits with confidence intervals are not included in version 1.2.0.
