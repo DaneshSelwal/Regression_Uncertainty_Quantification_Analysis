@@ -18,7 +18,7 @@ PHASES = [("hyperparameter_tuning", "NB1 Hyperparameter tuning (Optuna)", "01_hy
           ("conformal_predictions_nexcp_adaptivecp_mfcs", "NB6 NexCP and online conformal", "06_conformal_nexcp_online"),
           ("conformal_predictions_adaptive_coverage_policies", "NB7 Adaptive coverage policies (ACP)", "07_adaptive_coverage_policies"),
           ("hyperspherical_confidence_mapping_hcm", "NB8 Hyperspherical confidence mapping (HCM)", "08_hyperspherical_confidence_mapping")]
-REPO = "https://github.com/DaneshSelwal/Regression-UQ-Benchmark"
+REPO = "https://github.com/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis"
 CONF = ["Conformal (MAPIE/PUNCC)", "Weighted conformal (NexCP)", "Online conformal", "COP"]
 
 # ---------------------------------------------------------------- formatting
@@ -315,7 +315,7 @@ def latex(R, ds, F_):
     doc = TB.PREAMBLE + r"""
 \title{How Far Can a Regression Prediction Be Trusted?\\[2pt] \large Uncertainty Quantification on the """ + nm + r""" Dataset with Conformal, Distributional and Learned-Coverage Methods}
 """ + TB.AUTHORS + r"""
-\date{Regression UQ Benchmark v2.0 --- November 2026}
+\date{Regression UQ Analysis v2.0 --- November 2026}
 \begin{document}\maketitle
 \begin{abstract}""" + abstract + r"""\end{abstract}
 \tableofcontents
@@ -503,7 +503,7 @@ def readme(R, ds, F_):
     open(f"{A.dsdir(R, ds)}/README.md", "w").write("\n".join(lines) + "\n")
 
 # ---------------------------------------------------------------- phase READMEs
-NBV = "https://nbviewer.org/github/DaneshSelwal/Regression-UQ-Benchmark/blob/version2.0"
+NBV = "https://nbviewer.org/github/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis/blob/version2.0"
 def big_note(E, ph, limit_mb=10):
     """Executed notebooks too large for GitHub's notebook viewer: link nbviewer instead (files are unchanged)."""
     from urllib.parse import quote

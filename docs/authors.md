@@ -27,4 +27,4 @@ from the files the Kaggle runs wrote.
 ## How to cite
 
 See [Citation & authors](citation.md) and
-[`CITATION.cff`](https://github.com/DaneshSelwal/Regression-UQ-Benchmark/blob/version2.0/CITATION.cff).
+[`CITATION.cff`](https://github.com/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis/blob/version2.0/CITATION.cff).

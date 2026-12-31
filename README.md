@@ -1,8 +1,8 @@
-# Regression Uncertainty Quantification Benchmark
+# Regression Uncertainty Quantification Analysis
 
-[![Website](https://img.shields.io/badge/website-results-3f51b5)](https://daneshselwal.github.io/Regression-UQ-Benchmark/)
-[![Website build](https://github.com/DaneshSelwal/Regression-UQ-Benchmark/actions/workflows/pages.yml/badge.svg)](https://github.com/DaneshSelwal/Regression-UQ-Benchmark/actions/workflows/pages.yml)
-[![Release](https://img.shields.io/badge/release-v2.0.0-1baf7a)](https://github.com/DaneshSelwal/Regression-UQ-Benchmark/releases)
+[![Website](https://img.shields.io/badge/website-results-3f51b5)](https://daneshselwal.github.io/Regression_Uncertainty_Quantification_Analysis/)
+[![Website build](https://github.com/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis/actions/workflows/pages.yml/badge.svg)](https://github.com/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis/actions/workflows/pages.yml)
+[![Release](https://img.shields.io/badge/release-v2.0.0-1baf7a)](https://github.com/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 Tabular regression **with a calibrated 90% prediction interval for every prediction**. Nine tuned regressors
@@ -18,7 +18,7 @@ datasets, with hyperparameters selected on the training set only:
 | Weighted and online conformal prediction | NexCP, ACI, FACI, SF-OGD, SAOCP, online split / CV+ / J+aB, MFCS, COP, Extreme CP |
 | Learned and single-network uncertainty | Adaptive coverage policies (ACP), hyperspherical confidence mapping (HCM) |
 
-**→ Results, figures and the full method description: [project website](https://daneshselwal.github.io/Regression-UQ-Benchmark/)**
+**→ Results, figures and the full method description: [project website](https://daneshselwal.github.io/Regression_Uncertainty_Quantification_Analysis/)**
 
 ## Main study: Concrete
 
@@ -62,8 +62,8 @@ tools/                               Kaggle job builder, report and figure gener
 ## Quick start
 
 ```bash
-git clone https://github.com/DaneshSelwal/Regression-UQ-Benchmark.git
-cd Regression-UQ-Benchmark
+git clone https://github.com/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis.git
+cd Regression_Uncertainty_Quantification_Analysis
 ```
 
 1. On Kaggle, attach the dataset `daneshselwal/reguq-uq-data` (or upload a dataset's `data/` folder).
@@ -71,7 +71,7 @@ cd Regression-UQ-Benchmark
 3. Run notebooks 2–8 with the notebook 1 output attached. The first cell of every notebook installs the packages it needs.
 
 The notebooks were run on Kaggle CPU sessions (Python 3.13, scikit-learn 1.6.1, PyTorch 2.9); how, and how to rerun
-them, is described in [Reproducibility](https://daneshselwal.github.io/Regression-UQ-Benchmark/reproducibility/).
+them, is described in [Reproducibility](https://daneshselwal.github.io/Regression_Uncertainty_Quantification_Analysis/reproducibility/).
 
 ## Version 2.0
 
@@ -96,12 +96,12 @@ See [`CITATION.cff`](CITATION.cff).
 * **Dr. Mahesh Pal**: co-author and supervisor; provided the datasets.
 * **Claude (Anthropic)**, AI assistant (Claude Opus models in Claude Code): contributed to the v2.0 release under the
   principal author's direction. Notebook review and corrections, Kaggle runs, report and website tooling, and the
-  method explanations. Details: [Authors](https://daneshselwal.github.io/Regression-UQ-Benchmark/authors/).
+  method explanations. Details: [Authors](https://daneshselwal.github.io/Regression_Uncertainty_Quantification_Analysis/authors/).
 
 ## References
 
 The methods, models and software this work builds on:
-[References](https://daneshselwal.github.io/Regression-UQ-Benchmark/references/)
+[References](https://daneshselwal.github.io/Regression_Uncertainty_Quantification_Analysis/references/)
 ([source](references/REFERENCES.md)).
 
 ## License

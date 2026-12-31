@@ -82,7 +82,7 @@ def main(R):
     doc = TB.PREAMBLE + r"""
 \title{How Far Can a Regression Prediction Be Trusted?\\[2pt] \large A Benchmark of Conformal, Distributional and Learned-Coverage Uncertainty Quantification on Nine Engineering and Environmental Datasets}
 """ + TB.AUTHORS + r"""
-\date{Regression UQ Benchmark v2.0 --- November 2026}
+\date{Regression UQ Analysis v2.0 --- November 2026}
 \begin{document}\maketitle
 \begin{abstract}""" + abstract + r"""\end{abstract}
 \tableofcontents

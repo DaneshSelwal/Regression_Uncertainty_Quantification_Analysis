@@ -1,30 +1,30 @@
 ---
 title: "Citation & authors"
 description: >-
-  How to cite the Regression Uncertainty Quantification Benchmark; license, authors and acknowledgements.
+  How to cite the Regression Uncertainty Quantification Analysis; license, authors and acknowledgements.
 ---
 
 # Citation & authors
 
 ## Citation
 
-If you use this benchmark, please cite it (GitHub's *Cite this repository* button uses [`CITATION.cff`](https://github.com/DaneshSelwal/Regression-UQ-Benchmark/blob/version2.0/CITATION.cff)),
+If you use this benchmark, please cite it (GitHub's *Cite this repository* button uses [`CITATION.cff`](https://github.com/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis/blob/version2.0/CITATION.cff)),
 together with the original publications of the methods you use:
 
 ```bibtex
 @misc{selwal_pal_regression_uq_2026,
   author       = {Selwal, Danesh and Pal, Mahesh},
-  title        = {Regression Uncertainty Quantification Benchmark: Over Thirty Methods on
+  title        = {Regression Uncertainty Quantification Analysis: Over Thirty Methods on
                   Nine Engineering and Environmental Datasets},
   year         = {2026},
-  howpublished = {\url{https://github.com/DaneshSelwal/Regression-UQ-Benchmark}},
+  howpublished = {\url{https://github.com/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis}},
   note         = {Version 2.0.0}
 }
 ```
 
 ## License
 
-The code and documentation are released under the [MIT License](https://github.com/DaneshSelwal/Regression-UQ-Benchmark/blob/version2.0/LICENSE). The datasets are provided for research
+The code and documentation are released under the [MIT License](https://github.com/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis/blob/version2.0/LICENSE). The datasets are provided for research
 reproducibility; please acknowledge the original data sources when publishing results obtained on them.
 
 ## Acknowledgements and contact

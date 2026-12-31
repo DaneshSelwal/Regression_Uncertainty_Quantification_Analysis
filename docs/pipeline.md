@@ -42,7 +42,7 @@ Google Colab) and installs any missing package at these versions.
 1. Attach the Kaggle dataset `daneshselwal/reguq-uq-data`, or upload the dataset's `data/` folder.
 2. Run **notebook 1** (hyperparameter tuning). The `FIX K1` cell copies the CSV files into the expected layout.
 3. Run **notebooks 2–8**, adding the notebook 1 output as an input. The `FIX K2` cell locates `best_params.pkl`.
-4. For batch execution, [`tools/kaggle/`](https://github.com/DaneshSelwal/Regression-UQ-Benchmark/blob/version2.0/tools/kaggle/README.md) wraps a notebook in a papermill job, names the run
+4. For batch execution, [`tools/kaggle/`](https://github.com/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis/blob/version2.0/tools/kaggle/README.md) wraps a notebook in a papermill job, names the run
    `REG<DD>_<MM>_<YYYY>_<HH>_<MM>` and records it in [`docs/run_registry.tsv`](run_registry.tsv). Notebook 6 is run as
    one job per regressor to stay within Kaggle's 12-hour session limit.
 

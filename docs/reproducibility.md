@@ -16,7 +16,7 @@ description: >-
 | Executed notebooks | Stored with all cell outputs as `EXECUTED_*.ipynb` next to the Excel outputs |
 | Run identifiers | Every Kaggle run is named `REG<DD>_<MM>_<YYYY>_<HH>_<MM>` and listed in [`docs/run_registry.tsv`](run_registry.tsv); each `results/README.md` names its run |
 | Code changes | Every change against v1.2 is marked `# FIX <id>` and documented in [`docs/CHANGELOG_FIXES.md`](CHANGELOG_FIXES.md) |
-| Result summaries | [`tools/reports/build_summary.py`](https://github.com/DaneshSelwal/Regression-UQ-Benchmark/blob/version2.0/tools/reports/README.md) extracts the headline numbers of every notebook into `tools/reports/summary/<dataset>.json` without re-running any model |
+| Result summaries | [`tools/reports/build_summary.py`](https://github.com/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis/blob/version2.0/tools/reports/README.md) extracts the headline numbers of every notebook into `tools/reports/summary/<dataset>.json` without re-running any model |
 | README figures | `tools/reports/readme_figures.py` draws the figures in [the case study](concrete.md) from that summary into `docs/figures/concrete/` |
 | Known non-determinism | Optuna's search is not bit-reproducible; neural models (TabNet, CARD, ACP, HCM) depend on their seeds |
 

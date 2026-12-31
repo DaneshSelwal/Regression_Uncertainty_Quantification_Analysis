@@ -1,13 +1,13 @@
-site_name: Regression Uncertainty Quantification Benchmark
+site_name: Regression Uncertainty Quantification Analysis
 site_description: >-
   Reproducible benchmark of uncertainty quantification for tabular regression: conformal prediction,
   quantile regression, predictive distributions, diffusion (CARD), online conformal and learned coverage
   methods applied to nine tuned gradient-boosting and neural regressors on nine engineering and
   environmental datasets.
 site_author: Danesh Selwal, Mahesh Pal
-site_url: https://daneshselwal.github.io/Regression-UQ-Benchmark/
-repo_url: https://github.com/DaneshSelwal/Regression-UQ-Benchmark
-repo_name: Regression-UQ-Benchmark
+site_url: https://daneshselwal.github.io/Regression_Uncertainty_Quantification_Analysis/
+repo_url: https://github.com/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis
+repo_name: Regression_Uncertainty_Quantification_Analysis
 edit_uri: edit/version2.0/docs/
 copyright: Copyright &copy; 2026 Danesh Selwal and Mahesh Pal — MIT License
 
@@ -46,7 +46,7 @@ extra:
     benchmark, reproducible research, civil engineering, hydrology, water quality, geotechnical engineering
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/DaneshSelwal/Regression-UQ-Benchmark
+      link: https://github.com/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis
 
 markdown_extensions:
   - tables

@@ -6,7 +6,7 @@ description: >-
   coverage — wrapped around nine tuned regressors on nine engineering and environmental datasets.
 ---
 
-# Regression Uncertainty Quantification Benchmark
+# Regression Uncertainty Quantification Analysis
 
 **How far can a regression prediction be trusted?** This project tunes nine regressors (XGBoost, LightGBM, CatBoost,
 GPBoost, HistGradientBoosting, GradientBoosting, NGBoost, PGBM, TabNet) on engineering and environmental datasets and
@@ -51,6 +51,6 @@ confidence mapping).
 
 | What | Where |
 |---|---|
-| Code (notebooks), executed notebooks, Excel results | [GitHub](https://github.com/DaneshSelwal/Regression-UQ-Benchmark) — `notebooks/` (main study) and `examples/<dataset>/` |
+| Code (notebooks), executed notebooks, Excel results | [GitHub](https://github.com/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis) — `notebooks/` (main study) and `examples/<dataset>/` |
 | All nine datasets at a glance | [Datasets](datasets.md) |
 | Input data | Kaggle dataset `daneshselwal/reguq-uq-data`, and each dataset's `data/` folder |

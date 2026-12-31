@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this benchmark or its results, please cite it as below, together with the original papers of the methods you use."
-title: "Regression Uncertainty Quantification Benchmark: Over Thirty Methods on Nine Engineering and Environmental Datasets"
+title: "Regression Uncertainty Quantification Analysis: Over Thirty Methods on Nine Engineering and Environmental Datasets"
 type: software
 authors:
   - family-names: Selwal
@@ -10,8 +10,8 @@ authors:
 version: "2.0.0"
 date-released: "2026-11-24"
 license: MIT
-repository-code: "https://github.com/DaneshSelwal/Regression-UQ-Benchmark"
-url: "https://daneshselwal.github.io/Regression-UQ-Benchmark/"
+repository-code: "https://github.com/DaneshSelwal/Regression_Uncertainty_Quantification_Analysis"
+url: "https://daneshselwal.github.io/Regression_Uncertainty_Quantification_Analysis/"
 keywords:
   - uncertainty quantification
   - conformal prediction
